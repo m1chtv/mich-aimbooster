@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AimBooster Pro — منو</title>
+  <meta name="description" content="AimBooster Pro — تمرین هدف‌گیری با مودهای مختلف. تنظیمات و آمار در LocalStorage." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-app text-white">
+  <main class="container py-5">
+    <header class="d-flex justify-content-between align-items-center mb-4">
+      <h1 class="h3 mb-0">AimBooster Pro</h1>
+      <div class="d-flex gap-2 align-items-center">
+        <a class="btn btn-sm btn-outline-light" href="settings.html" aria-label="تنظیمات">تنظیمات</a>
+        <button id="themeToggle" class="btn btn-sm btn-warning" aria-pressed="false">تغییر تم</button>
+      </div>
+    </header>
+
+    <section class="row g-3" id="modes">
+      <div class="col-12">
+        <p class="lead small">مود دلخواه رو انتخاب کن — تنظیمات بیشتر در Settings ذخیره میشه.</p>
+      </div>
+
+      <!-- Mode Cards -->
+      <div class="col-md-4">
+        <button class="mode-card btn" data-mode="speed" aria-pressed="false" aria-label="Speed Mode">
+          <div class="card glass p-3 text-start">
+            <h3 class="h5 mb-1">Speed</h3>
+            <p class="small mb-0">30s — بیشترین تعداد Treffer</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="col-md-4">
+        <button class="mode-card btn" data-mode="accuracy" aria-pressed="false" aria-label="Accuracy Mode">
+          <div class="card glass p-3 text-start">
+            <h3 class="h5 mb-1">Accuracy</h3>
+            <p class="small mb-0">تمرین بدون تایمر — درصد دقت واقعی</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="col-md-4">
+        <button class="mode-card btn" data-mode="reaction" aria-pressed="false" aria-label="Reaction Time Mode">
+          <div class="card glass p-3 text-start">
+            <h3 class="h5 mb-1">Reaction</h3>
+            <p class="small mb-0">تاخیر تصادفی — زمان واکنش ثبت می‌شود</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="col-md-4">
+        <button class="mode-card btn" data-mode="free" aria-pressed="false" aria-label="Free Mode">
+          <div class="card glass p-3 text-start">
+            <h3 class="h5 mb-1">Free</h3>
+            <p class="small mb-0">بدون زمان — تمرین آزاد</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="col-md-4">
+        <button class="mode-card btn" data-mode="hard" aria-pressed="false" aria-label="Hard Mode">
+          <div class="card glass p-3 text-start">
+            <h3 class="h5 mb-1">Hard</h3>
+            <p class="small mb-0">تارگت کوچک و حرکت‌کننده</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="col-md-4">
+        <button class="mode-card btn" data-mode="ultra" aria-pressed="false" aria-label="Ultra Mode">
+          <div class="card glass p-3 text-start">
+            <h3 class="h5 mb-1">Ultra</h3>
+            <p class="small mb-0">سخت‌ترین: کوچک + سریع حرکت‌کننده</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="col-12 mt-4 text-center">
+        <a id="startBtn" class="btn btn-lg btn-primary" href="#" aria-label="شروع">Start Selected Mode</a>
+      </div>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

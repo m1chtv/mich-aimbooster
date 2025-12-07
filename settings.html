@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Settings — AimBooster Pro</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-app text-white">
+  <main class="container py-4">
+    <h2 class="h4 mb-3">تنظیمات</h2>
+
+    <form id="settingsForm" class="row g-3">
+      <div class="col-md-6">
+        <label class="form-label">Theme</label>
+        <select id="theme" class="form-select">
+          <option value="dark">Dark (Glass)</option>
+          <option value="neon">Neon</option>
+          <option value="clean">Clean</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Target Shape</label>
+        <select id="targetShape" class="form-select">
+          <option value="circle">دایره</option>
+          <option value="square">مربع</option>
+          <option value="glow">Glow</option>
+        </select>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Target Color</label>
+        <input id="targetColor" type="color" class="form-control form-control-color" value="#ff5722">
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Target Size (px)</label>
+        <input id="targetSize" type="range" min="16" max="120" class="form-range" value="40">
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Enable Sounds</label>
+        <select id="sounds" class="form-select">
+          <option value="on">On</option>
+          <option value="off">Off</option>
+        </select>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Miss Penalty</label>
+        <input id="missPenalty" type="number" min="0" max="10" class="form-control" value="1">
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Show Misses</label>
+        <select id="showMisses" class="form-select">
+          <option value="on">On</option>
+          <option value="off">Off</option>
+        </select>
+      </div>
+
+      <div class="col-12 d-flex gap-2 mt-3">
+        <button type="submit" class="btn btn-primary">Save</button>
+        <button id="resetStorage" type="button" class="btn btn-outline-danger">Reset All Data</button>
+      </div>
+    </form>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+:root{
+  --bg:#0f1620;             /* slightly lighter base */
+  --panel: rgba(255,255,255,0.045);
+  --glass: rgba(255,255,255,0.035);
+  --accent:#ff6b3d;         /* warm accent */
+  --muted:#a3acb5;
+  --radius:12px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body.bg-app{
+  background: linear-gradient(180deg, #0b1117 0%, var(--bg) 100%);
+  margin:0; font-size:16px; color:#e9eef6;
+}
+
+/* Cards & glass */
+.glass{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:var(--radius);
+  border:1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+
+/* Modes selection */
+.mode-card{width:100%; text-align:left; transition:transform .12s ease}
+.mode-card.selected{transform:translateY(-6px); box-shadow:0 12px 30px rgba(0,0,0,0.45)}
+.mode-card .card{height:100%}
+
+/* Layout for game */
+.game-shell{
+  display:grid;
+  /* grid-template-columns: 1fr 320px; */
+  gap:16px;
+  height:100vh;
+  padding:12px;
+  align-items:start;
+}
+@media (max-width:900px){
+  .game-shell{grid-template-columns:1fr; grid-auto-rows:auto 1fr auto; height:100%}
+}
+
+/* Top bar */
+.game-top{background:var(--panel); border-radius:10px; padding:10px}
+
+/* Game area */
+.game-area{
+  background: linear-gradient(180deg, rgba(12,16,20,0.35), rgba(8,10,12,0.25));
+  border-radius:12px;
+  overflow:hidden;
+  position:relative;
+  min-height:60vh;
+  outline:none;
+  padding:0;
+}
+.game-area:focus{box-shadow: 0 0 0 4px rgba(255,107,61,0.08)}
+
+/* Side panel */
+.game-panel{background:var(--panel); border-radius:12px; height: auto; overflow:auto; padding-bottom:20px}
+
+/* Targets */
+.target{
+  position:absolute; border-radius:50%;
+  cursor:pointer; display:flex; align-items:center; justify-content:center;
+  transition: transform .06s ease, box-shadow .08s ease;
+  border: 2px solid rgba(255,255,255,0.06);
+}
+.target.square{border-radius:6px}
+.target.glow{box-shadow:0 0 20px rgba(255,107,61,0.55), inset 0 0 8px rgba(255,255,255,0.02)}
+
+/* Floating feedback */
+.hit-pop{
+  position:fixed; transform:translate(-50%,-50%); pointer-events:none; font-weight:700; z-index:9999;
+  /* background: rgba(0,0,0,0.45); padding:6px 10px; border-radius:8px; */
+}
+
+/* small text */
+.small-muted{color:var(--muted); font-size:0.92rem}
+
+/* modal tweaks */
+.modal-content.bg-dark{background: linear-gradient(180deg,#0b0f12,#0f1620); border:1px solid rgba(255,255,255,0.03)}
